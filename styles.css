@@ -1,0 +1,1159 @@
+/* =========================================
+   JENBEAUTY WEBSITE
+   MAIN STYLESHEET
+========================================= */
+
+
+/* =========================================
+   1. GOOGLE FONTS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+/* =========================================
+   2. ROOT VARIABLES
+========================================= */
+
+:root {
+    --ink: #33252b;
+    --muted: #76666d;
+    --pink: #b85f7d;
+    --rose: #f8e9ee;
+    --cream: #fffaf8;
+    --line: #f0dfe5;
+    --white: #fff;
+    --shadow: 0 16px 45px rgba(78, 38, 54, .09);
+}
+
+
+/* =========================================
+   3. GLOBAL STYLES
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.65;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+
+/* =========================================
+   4. BUTTONS
+========================================= */
+
+button,
+.button {
+    border: 0;
+    border-radius: 999px;
+    background: var(--pink);
+    color: white;
+    padding: 12px 22px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-block;
+    transition: .2s;
+}
+
+button:hover,
+.button:hover {
+    background: #984661;
+    transform: translateY(-1px);
+}
+
+.outline {
+    background: transparent;
+    color: var(--pink);
+    border: 1px solid var(--pink);
+}
+
+.icon-btn {
+    background: var(--rose);
+    color: var(--ink);
+    padding: 8px 13px;
+}
+
+
+/* =========================================
+   5. CONTAINER
+========================================= */
+
+.container {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+
+
+/* =========================================
+   6. TOP BAR
+========================================= */
+
+.topbar {
+    background: #38272f;
+    color: #fff;
+    text-align: center;
+    padding: 7px 12px;
+    font-size: .82rem;
+    letter-spacing: .04em;
+}
+
+
+/* =========================================
+   7. HEADER AND NAVIGATION
+========================================= */
+
+.site-header {
+    background: #fffaf8eF;
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-wrap {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--pink);
+    letter-spacing: -.04em;
+}
+
+.logo span {
+    color: var(--ink);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+nav a {
+    font-size: .94rem;
+    font-weight: 600;
+    color: #59464e;
+}
+
+nav a.active,
+nav a:hover {
+    color: var(--pink);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+
+/* =========================================
+   8. HOMEPAGE HERO SECTION
+========================================= */
+
+.hero {
+    padding: 70px 0 75px;
+    background: linear-gradient(
+        110deg,
+        #f9e8ed 0%,
+        #fff8f5 60%,
+        #f4dce4 100%
+    );
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: .18em;
+    color: var(--pink);
+    font-size: .76rem;
+    font-weight: 700;
+}
+
+.hero h1,
+.page-hero h1 {
+    font: 600 clamp(2.7rem, 5.5vw, 4.8rem)/1.08 'Playfair Display', serif;
+    margin: 14px 0 18px;
+    letter-spacing: -.04em;
+}
+
+.hero p {
+    max-width: 520px;
+    color: #6d5b63;
+    font-size: 1.06rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HERO VIDEO */
+.hero-image {
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.hero-image video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+    .hero-image {
+        height: 500px;
+    }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 600px) {
+    .hero-image {
+        height: 400px;
+        width: 100%;
+    }
+}
+
+/* =========================================
+   9. GENERAL SECTIONS
+========================================= */
+
+.section {
+    padding: 72px 0;
+}
+
+.section-head {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.section-head h2,
+.content h2 {
+    font: 600 clamp(2rem, 4vw, 3rem)/1.15 'Playfair Display', serif;
+    margin: 8px 0 12px;
+}
+
+.section-head p,
+.muted {
+    color: var(--muted);
+}
+
+
+/* =========================================
+   10. FEATURE AND VALUE CARDS
+========================================= */
+
+.feature-grid,
+.product-grid,
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.feature-card,
+.value-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--rose);
+    display: grid;
+    place-items: center;
+    font-size: 1.35rem;
+    margin-bottom: 14px;
+}
+
+.feature-card h3,
+.value-card h3 {
+    margin: 0 0 8px;
+}
+
+
+/* =========================================
+   11. SPLIT SECTIONS
+========================================= */
+
+.soft-section {
+    background: #fbf0f3;
+}
+
+.split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.split-image {
+    height: 440px;
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.split-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   12. INNER PAGE HERO
+========================================= */
+
+.page-hero {
+    padding: 64px 0;
+    text-align: center;
+    background: linear-gradient(120deg, #f8e6ec, #fff8f5);
+}
+
+.page-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin: 8px;
+}
+
+.page-hero p {
+    color: var(--muted);
+    max-width: 620px;
+    margin: 12px auto;
+}
+
+
+/* =========================================
+   13. PRODUCT TOOLBAR
+========================================= */
+
+.product-toolbar {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.product-toolbar input,
+.product-toolbar select,
+.form-control {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: var(--ink);
+    width: 100%;
+    outline-color: var(--pink);
+}
+
+.product-toolbar input {
+    max-width: 360px;
+}
+
+.product-toolbar select {
+    max-width: 190px;
+}
+
+
+/* =========================================
+   14. PRODUCT CARDS
+========================================= */
+
+.product-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card > img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    background: var(--rose);
+}
+
+.product-info {
+    padding: 19px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.category {
+    font-size: .73rem;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: var(--pink);
+    font-weight: 700;
+}
+
+.product-info h3 {
+    margin: 6px 0;
+    font-size: 1.08rem;
+}
+
+.product-info p {
+    font-size: .9rem;
+    color: var(--muted);
+    margin: 0 0 12px;
+}
+
+.price {
+    font-size: 1.1rem;
+    color: #9d4563;
+    margin-top: auto;
+    padding: 8px 0 14px;
+}
+
+.add-button {
+    width: 100%;
+}
+
+.empty-message {
+    text-align: center;
+    color: var(--muted);
+    padding: 30px;
+}
+
+
+/* =========================================
+   15. CONTACT SECTION
+========================================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 35px;
+}
+
+.contact-panel,
+.contact-form {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+}
+
+.contact-detail {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.contact-detail:last-child {
+    border: 0;
+}
+
+
+/* =========================================
+   16. FORM ELEMENTS
+========================================= */
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: .9rem;
+    margin-bottom: 6px;
+}
+
+.form-control {
+    display: block;
+}
+
+.form-control:focus {
+    border-color: var(--pink);
+}
+
+textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+/* =========================================
+   17. FOOTER
+========================================= */
+
+.site-footer {
+    background: #38272f;
+    color: #f9edf1;
+    padding: 45px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-logo {
+    font: 700 2rem 'Playfair Display', serif;
+    color: #f0b9ca;
+}
+
+.site-footer p,
+.site-footer a {
+    color: #d8c5cc;
+    font-size: .9rem;
+}
+
+.site-footer h4 {
+    margin: 0 0 12px;
+    color: white;
+}
+
+.footer-links {
+    display: grid;
+    gap: 8px;
+}
+
+.copyright {
+    border-top: 1px solid #5c4650;
+    margin-top: 30px;
+    padding-top: 16px;
+    text-align: center;
+    color: #c9b4bd;
+    font-size: .82rem;
+}
+
+
+/* =========================================
+   18. SHOPPING CART
+========================================= */
+
+.cart-trigger {
+    position: relative;
+}
+
+.cart-count {
+    background: #38272f;
+    color: white;
+    border-radius: 50%;
+    font-size: .7rem;
+    padding: 2px 6px;
+    margin-left: 4px;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: #1e111799;
+    z-index: 40;
+    opacity: 0;
+    visibility: hidden;
+    transition: .25s;
+}
+
+.overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-panel {
+    position: fixed;
+    right: -440px;
+    top: 0;
+    height: 100vh;
+    width: min(420px, 92vw);
+    background: #fff;
+    z-index: 50;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    transition: .3s;
+    overflow: auto;
+}
+
+.cart-panel.show {
+    right: 0;
+}
+
+.panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.cart-item h4,
+.cart-item p {
+    margin: 0;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.quantity-controls button {
+    padding: 4px 10px;
+}
+
+.remove-btn {
+    background: #f4e4e8;
+    color: #8c3e59;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 1.15rem;
+    padding: 20px 0;
+}
+
+
+/* =========================================
+   19. MODALS AND ADMIN PANEL
+========================================= */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: #21141b99;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 26px;
+    width: min(560px, 100%);
+    max-height: 90vh;
+    overflow: auto;
+}
+
+.modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-product {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid var(--line);
+}
+
+.admin-product button {
+    padding: 6px 12px;
+    background: #7b3d52;
+}
+
+
+/* =========================================
+   20. UTILITY CLASSES
+========================================= */
+
+.small-link {
+    font-size: .8rem;
+    text-decoration: underline;
+    opacity: .7;
+    cursor: pointer;
+}
+
+.notice {
+    background: #fff2f5;
+    border-left: 3px solid var(--pink);
+    padding: 12px 15px;
+    border-radius: 8px;
+    color: #76535f;
+    font-size: .88rem;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+/* =========================================
+   21. TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 800px) {
+
+    .hero-grid,
+    .split,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 48px 0;
+    }
+
+    .hero-image {
+        height: 360px;
+        max-width: 560px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .feature-grid,
+    .product-grid,
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .nav-wrap {
+        min-height: 70px;
+    }
+
+}
+
+
+/* =========================================
+   22. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 560px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-wrap {
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+
+    .nav-wrap nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 8px 0 14px;
+    }
+
+    .nav-wrap nav.open {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 2.75rem;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    .section {
+        padding: 52px 0;
+    }
+
+    .feature-grid,
+    .product-grid,
+    .values-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-card > img {
+        height: 250px;
+    }
+
+    .product-toolbar input,
+    .product-toolbar select {
+        max-width: none;
+    }
+
+    .footer-grid {
+        gap: 22px;
+    }
+
+}
+
+
+/* =========================================
+   23. JENBEAUTY ASSISTANT CHATBOT
+========================================= */
+
+
+/* CHAT LAUNCHER */
+
+.jb-chat-launcher {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 18px;
+    border: 0;
+    border-radius: 999px;
+    background: #a94f6d;
+    color: #fff;
+    box-shadow: 0 9px 28px rgba(77, 34, 50, .28);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.jb-launch-icon {
+    font-size: 1.25rem;
+}
+
+.jb-chat-dot,
+.jb-online-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #8bd3a1;
+}
+
+.jb-chat-dot {
+    position: absolute;
+    right: 12px;
+    top: 9px;
+    border: 2px solid #a94f6d;
+}
+
+
+/* CHAT WINDOW */
+
+.jb-chat-widget {
+    position: fixed;
+    right: 20px;
+    bottom: 84px;
+    z-index: 1001;
+    width: min(380px, calc(100vw - 28px));
+    height: min(590px, calc(100dvh - 115px));
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    background: #fffaf8;
+    border: 1px solid #f0dfe5;
+    border-radius: 20px;
+    box-shadow: 0 18px 55px rgba(51, 28, 38, .24);
+    font-family: 'DM Sans', sans-serif;
+    color: #33252b;
+}
+
+.jb-chat-widget.open {
+    display: flex;
+}
+
+
+/* CHAT HEADER */
+
+.jb-chat-header {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 15px;
+    background: linear-gradient(120deg, #f8e6ec, #fff8f5);
+    border-bottom: 1px solid #f0dfe5;
+}
+
+.jb-chat-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #a94f6d;
+    color: white;
+    font: 700 1rem 'Playfair Display', serif;
+}
+
+.jb-chat-heading {
+    display: grid;
+    gap: 2px;
+    flex: 1;
+}
+
+.jb-chat-heading strong {
+    font-size: .96rem;
+}
+
+.jb-chat-heading small {
+    font-size: .75rem;
+    color: #76666d;
+}
+
+.jb-online-dot {
+    width: 7px;
+    height: 7px;
+    margin-right: 4px;
+}
+
+.jb-chat-close {
+    background: transparent;
+    color: #59464e;
+    font-size: 1.65rem;
+    padding: 2px 9px;
+    line-height: 1;
+}
+
+
+/* CHAT MESSAGES */
+
+.jb-chat-messages {
+    padding: 15px;
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    scroll-behavior: smooth;
+}
+
+.jb-chat-message {
+    max-width: 88%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.jb-chat-message.bot {
+    align-self: flex-start;
+}
+
+.jb-chat-message.user {
+    align-self: flex-end;
+}
+
+.jb-message-name {
+    font-size: .68rem;
+    color: #8b6574;
+    font-weight: 700;
+    padding: 0 5px;
+}
+
+.jb-chat-message p {
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 14px;
+    background: #f7e9ee;
+    color: #49343d;
+    font-size: .87rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.jb-chat-message.user p {
+    background: #a94f6d;
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.jb-chat-message.bot p {
+    border-bottom-left-radius: 4px;
+}
+
+
+/* QUICK REPLY BUTTONS */
+
+.jb-chat-quick {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    padding: 0 13px 11px;
+}
+
+.jb-chat-quick button {
+    padding: 7px 10px;
+    background: #fff;
+    color: #994762;
+    border: 1px solid #e8cbd5;
+    font-size: .73rem;
+    font-weight: 600;
+    border-radius: 999px;
+}
+
+.jb-chat-quick button:hover {
+    background: #f8e9ee;
+    transform: none;
+}
+
+
+/* CHAT INPUT FORM */
+
+.jb-chat-form {
+    display: flex;
+    gap: 8px;
+    padding: 11px;
+    border-top: 1px solid #f0dfe5;
+    background: white;
+}
+
+.jb-chat-form input {
+    min-width: 0;
+    flex: 1;
+    border: 1px solid #ead6dd;
+    border-radius: 999px;
+    padding: 11px 14px;
+    outline-color: #b85f7d;
+    font-size: .88rem;
+}
+
+.jb-chat-form button {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    flex: 0 0 42px;
+}
+
+
+/* CHAT FOOTER */
+
+.jb-chat-foot {
+    text-align: center;
+    padding: 0 8px 9px;
+    background: white;
+    color: #8b7a80;
+    font-size: .65rem;
+}
+
+
+/* CHAT PRODUCT RECOMMENDATIONS */
+
+.jb-chat-link {
+    color: #9e4967;
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+.jb-chat-product {
+    display: block;
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px solid #e7cbd5;
+}
+
+.jb-chat-product strong {
+    display: block;
+}
+
+.jb-chat-product small {
+    color: #806b73;
+}
+
+.jb-chat-empty {
+    font-size: .8rem;
+    color: #76666d;
+}
+
+
+/* CHAT MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .jb-chat-launcher {
+        right: 14px;
+        bottom: 14px;
+        padding: 12px 15px;
+    }
+
+    .jb-chat-widget {
+        right: 10px;
+        bottom: 76px;
+        width: calc(100vw - 20px);
+        height: min(570px, calc(100dvh - 95px));
+        border-radius: 17px;
+    }
+
+    .jb-chat-quick {
+        gap: 6px;
+    }
+
+    .jb-chat-quick button {
+        font-size: .69rem;
+    }
+
+}
